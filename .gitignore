@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Local / editor
+*.local
+.DS_Store
+.vscode/
+.idea/
+
+# Env files — ZenFocus needs none, but never commit one if it appears
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+
+# Claude Code local config (tool-specific, not part of the project)
+.claude/

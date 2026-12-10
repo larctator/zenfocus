@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+/* Swiss-minimalist baseline (Constitution Article V).
+   System font stack for now; self-hosted Inter + monospace face come in the
+   UI milestone (M4) so we never depend on a font CDN at runtime (Article I). */
+:root {
+  color-scheme: light;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
