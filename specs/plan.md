@@ -3,7 +3,7 @@
 > Derived from [spec.md](./spec.md) and gated by [constitution.md](../memory/constitution.md).
 > Every technology choice and refactor below traces to a requirement or a constitutional article.
 
-**Version:** draft-0.1 · **Target platform:** local dev (Node 20+); deployable as static files.
+**Version:** draft-0.1 · **Target platform:** local dev (Node 22+; CI on Node 24); deployable as static files.
 
 ---
 

@@ -9,7 +9,7 @@ backend, no accounts, no API keys, no network calls at runtime.
 
 ## Run locally
 
-**Prerequisites:** Node.js 20+ (developed on Node 26, npm 11).
+**Prerequisites:** Node.js 22+ (CI builds on Node 24).
 
 ```bash
 npm install
