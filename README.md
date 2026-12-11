@@ -3,8 +3,10 @@
 A Swiss-minimalist, **local-first** Pomodoro focus timer with session tracking. Client-only — no
 backend, no accounts, no API keys, no network calls at runtime.
 
-> Built using **Spec-Driven Development**. The specification is the source of truth: see [`specs/spec.md`](specs/spec.md), the design rationale in
-> [`specs/plan.md`](specs/plan.md), the task backlog in [`specs/tasks.md`](specs/tasks.md), and the
+**Live app:** <https://larctator.github.io/zenfocus/> · **Source:** <https://github.com/larctator/zenfocus>
+
+> Built using **Spec-Driven Development**. The specification is the source of truth: see
+> [`specs/spec.md`](specs/spec.md), the design rationale in [`specs/plan.md`](specs/plan.md), the task backlog in [`specs/tasks.md`](specs/tasks.md), and the
 > governing principles in [`memory/constitution.md`](memory/constitution.md).
 
 ## Run locally
@@ -42,7 +44,7 @@ The suite has 65 passing tests; lint and build are clean. See
 [`specs/verification.md`](specs/verification.md) for the acceptance evidence and the manual checks
 still pending on a real machine.
 
-**Next:** M8: publish to GitHub and deploy to GitHub Pages (see [`specs/tasks.md`](specs/tasks.md)).
+**Published:** the app is deployed to GitHub Pages from `main` by a GitHub Actions workflow (tests, then build, then deploy). See [`specs/tasks.md`](specs/tasks.md) for the full task history.
 
 ## Features
 

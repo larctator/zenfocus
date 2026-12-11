@@ -57,7 +57,7 @@
 ## M8 — Publish + deploy
 - ✅ **T-801** `git init`, `.gitignore` (node_modules, dist, **any secrets**), initial commit.
 - ✅ **T-802** Confirm no secrets in tree; create GitHub repo (private until Pages is enabled); push (SDD docs included).
-- **T-803** *(workflow + Vite `base` in place; awaiting public repo + first deploy)* **Deploy to GitHub Pages** (decided 2026-07-07): set Vite `base: '/<repo>/'`, add a Pages build/deploy GitHub Actions workflow; the bookmarkable Pages URL is the canonical access origin.
+- ✅ **T-803** **Deploy to GitHub Pages** (done 2026-12-10): Vite `base: '/zenfocus/'` for production builds and a Pages build/deploy GitHub Actions workflow (tests → build → deploy). Live at <https://larctator.github.io/zenfocus/>; CI on Node 24 (2026-12-11).
 
 ---
 
